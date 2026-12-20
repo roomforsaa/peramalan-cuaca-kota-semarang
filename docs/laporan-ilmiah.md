@@ -122,8 +122,9 @@ Tabel 2. Metrik per fold untuk set improved.
 | 6 | 2024-04-18–2024-04-29 | 12 | 13.591 | 9.633 | -0.155 |
 
 Keragaman ini menunjukkan bahwa satu angka agregat tidak mencerminkan
-stabilitas. Fold 3 memiliki RMSE rendah tetapi R² negatif karena varians aktual
-pada periode itu kecil; fold 5 memiliki RMSE tinggi, kemungkinan karena kejadian
+stabilitas. Fold 3 memiliki RMSE rendah tetapi R² negatif, yang berarti
+kesalahan prediksi pada periode itu masih lebih besar daripada varians aktual
+di sekitar rata-ratanya; fold 5 memiliki RMSE tinggi, kemungkinan karena kejadian
 ekstrem.
 
 ## 5. Pembahasan

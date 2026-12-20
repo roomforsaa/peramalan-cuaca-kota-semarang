@@ -83,9 +83,9 @@ berguna untuk membaca kecenderungan, tetapi juga tidak seluruh cerita.
 
 Saya juga menambahkan metrik per fold. Kinerja tidak stabil: RMSE berkisar
 3,64–25,21 mm dan R² dari -0,205 sampai 0,149. Satu angka agregat bisa
-menyesatkan. Ada fold dengan RMSE rendah tetapi R² negatif karena varians aktual
-periode itu kecil; ada fold dengan RMSE tinggi, kemungkinan karena kejadian
-ekstrem.
+menyesatkan. Ada fold dengan RMSE rendah tetapi R² negatif — kesalahan prediksinya
+masih lebih besar daripada varians aktual periode itu — dan ada fold dengan
+RMSE tinggi, kemungkinan karena kejadian ekstrem.
 
 ## Yang Saya Perbaiki dari Notebook Asli
 
