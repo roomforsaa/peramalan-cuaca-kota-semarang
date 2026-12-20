@@ -1,0 +1,5 @@
+[baseline]
+Y = -8.0357 + 1.578Tn + 0.40485Tx - 2.293Tavg + 0.3218RH_avg + 0.15094RR - 0.017474ff_x + 0.0024664ddd_x + 0.31639ff_avg
+
+[improved]
+Y = -18.02 + 0.2744Tx - 2.0561Tavg + 0.45092RH_avg + 0.10943RR + 0.0010354ddd_x - 0.16117Tx_lag1 + 1.6211Tavg_lag1 - 0.054585RH_avg_lag1 + 0.1391RR_lag1 + 0.0012048ddd_x_lag1

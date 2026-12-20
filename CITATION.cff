@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Peramalan Curah Hujan Harian Kota Semarang dengan Regresi Linear Berganda dan Backtest Waktu"
+type: software
+authors:
+  - name: roomforsaa
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/roomforsaa/peramalan-cuaca-kota-semarang"

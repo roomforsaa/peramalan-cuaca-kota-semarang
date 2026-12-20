@@ -1,0 +1,7 @@
+Analisis heuristik potensi banjir
+--------------------------------
+Prediksi curah hujan tertinggi backtest (improved): 35.73 mm
+Ambang heuristik: 46.00 mm
+Persentase potensi banjir: 77.66%
+Label: berpotensi banjir
+Catatan: ambang 46 mm tidak berasal dari data kejadian banjir.
