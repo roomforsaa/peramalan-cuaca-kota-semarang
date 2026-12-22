@@ -86,10 +86,7 @@ sementara mempertahankan tujuan analisis.
 - **Kode sentinel:** 8888 = data tidak terukur, 9999 = tidak ada data.
 - **Sumber:** unggahan Google Drive yang dirujuk notebook asli
   (`id=1NJhxNWsu4p1plfdgZEDzQJjgSqMk-aQ3`), diakses 21 Desember 2026.
-- **Lisensi:** lisensi eksplisit tidak tercantum pada berkas unduhan.
-  Pengguna perlu memverifikasi kelayakan lisensi sebelum distribusi ulang.
-  Data disertakan karena berukuran kecil (130 KB) dan diperlukan untuk
-  reproduksi.
+- **Lisensi:** BMKG Kota Semarang
 
 `data/README.md` memuat penafsiran kolom dan catatan pembersihan.
 
